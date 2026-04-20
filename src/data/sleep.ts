@@ -1,0 +1,120 @@
+import { ContentItem } from '../types';
+
+export const SLEEP_CONTENT: ContentItem[] = [
+  {
+    id: 'sleep-1',
+    title: 'Night Island',
+    subtitle: 'SLEEP STORY',
+    category: 'sleep',
+    tags: ['story', 'calm'],
+    duration: 2400,
+    description:
+      'Drift off to a magical island where gentle waves and soft breezes lull you into a deep, restful sleep.',
+    imageColor: '#3E3E6E',
+    imageEmoji: '🏝️',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3',
+    isFeatured: true,
+    relatedIds: ['sleep-2', 'sleep-3'],
+  },
+  {
+    id: 'sleep-2',
+    title: 'Sweet Sleep',
+    subtitle: 'SLEEP STORY',
+    category: 'sleep',
+    tags: ['story', 'nature'],
+    duration: 1800,
+    description:
+      'A soothing bedtime story set in an enchanted forest where all the creatures are settling in for the night.',
+    imageColor: '#2C3E6E',
+    imageEmoji: '🌲',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3',
+    relatedIds: ['sleep-1', 'sleep-4'],
+  },
+  {
+    id: 'sleep-3',
+    title: 'Moon Walk',
+    subtitle: 'SLEEP STORY',
+    category: 'sleep',
+    tags: ['story', 'space'],
+    duration: 2100,
+    description:
+      'Float through the cosmos on a gentle moonwalk, as stars guide you toward peaceful slumber.',
+    imageColor: '#1E2850',
+    imageEmoji: '🌕',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3',
+    relatedIds: ['sleep-2', 'sleep-5'],
+  },
+  {
+    id: 'sleep-4',
+    title: 'Rain on Leaves',
+    subtitle: 'SLEEP MUSIC',
+    category: 'sleep',
+    tags: ['music', 'nature', 'rain'],
+    duration: 3600,
+    description:
+      'The gentle patter of rain on forest leaves creates a natural white noise perfect for deep sleep.',
+    imageColor: '#1A3A4A',
+    imageEmoji: '🌧️',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3',
+    relatedIds: ['sleep-5', 'sleep-6'],
+  },
+  {
+    id: 'sleep-5',
+    title: 'Deep Ocean',
+    subtitle: 'SLEEP MUSIC',
+    category: 'sleep',
+    tags: ['music', 'nature', 'ocean'],
+    duration: 3600,
+    description:
+      'Immerse yourself in the gentle sounds of the deep ocean for a night of truly restorative sleep.',
+    imageColor: '#0D2137',
+    imageEmoji: '🌊',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3',
+    relatedIds: ['sleep-4', 'sleep-1'],
+  },
+  {
+    id: 'sleep-6',
+    title: 'Fireplace',
+    subtitle: 'SLEEP MUSIC',
+    category: 'sleep',
+    tags: ['music', 'cozy'],
+    duration: 3600,
+    description:
+      'The warm, crackling sounds of a fireplace create a cozy atmosphere to help you unwind and drift off.',
+    imageColor: '#3D1A0A',
+    imageEmoji: '🔥',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3',
+    relatedIds: ['sleep-4', 'sleep-2'],
+  },
+  {
+    id: 'sleep-7',
+    title: 'Cloudy Day',
+    subtitle: 'SLEEP STORY',
+    category: 'sleep',
+    tags: ['story', 'calm'],
+    duration: 1800,
+    description:
+      'Float on soft clouds above the worries of the day and let the sky carry you to dreamland.',
+    imageColor: '#2A2A4E',
+    imageEmoji: '☁️',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3',
+    relatedIds: ['sleep-3', 'sleep-1'],
+  },
+  {
+    id: 'sleep-8',
+    title: 'Crystal Cave',
+    subtitle: 'SLEEP STORY',
+    category: 'sleep',
+    tags: ['story', 'adventure'],
+    duration: 2700,
+    description:
+      'Explore a hidden crystal cave where glowing stones and gentle echoes create the perfect sleep sanctuary.',
+    imageColor: '#1E1E3A',
+    imageEmoji: '💎',
+    audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3',
+    relatedIds: ['sleep-3', 'sleep-7'],
+  },
+];
+
+export const SLEEP_MUSIC = SLEEP_CONTENT.filter((c) => c.subtitle === 'SLEEP MUSIC');
+export const SLEEP_STORIES = SLEEP_CONTENT.filter((c) => c.subtitle === 'SLEEP STORY');
